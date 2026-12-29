@@ -68,32 +68,7 @@ project-web/
 
 ---
 
-## Cara Instalasi di Localhost (XAMPP / Laragon)
 
-1. **Salin Folder Proyek**
-   - Ekstrak dan letakkan folder `project-web` ke dalam direktori root server lokal Anda:
-     - **XAMPP**: `C:\xampp\htdocs\project-web`
-     - **Laragon**: `C:\laragon\www\project-web`
-
-2. **Jalankan Apache & MySQL**
-   - Buka panel kontrol XAMPP atau Laragon, lalu klik **Start** pada layanan **Apache** dan **MySQL**.
-
-3. **Import Database**
-   - Buka browser dan akses `http://localhost/phpmyadmin`.
-   - Klik tab **Import** (atau buat database baru bernama `db_perpustakaan`).
-   - Pilih file `database.sql` yang ada di dalam folder `project-web`, lalu klik **Go / Import**.
-
-4. **Sesuaikan Konfigurasi Koneksi (Opsional)**
-   - Buka `config/koneksi.php`. Secara default konfigurasi menggunakan:
-     - Host: `localhost`
-     - Database: `db_perpustakaan`
-     - Username: `root`
-     - Password: *(kosong)*
-
-5. **Jalankan Aplikasi**
-   - Buka browser dan akses: `http://localhost/project-web/`
-
----
 
 ## Akun Demo Petugas / Admin
 
